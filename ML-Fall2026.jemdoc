@@ -32,6 +32,9 @@
 - [Teaching/Lecture/2026/3_LM.pdf Lecture 3]
 - [Teaching/Lecture/2026/4_LogisticReg.pdf Lecture 4]
 - [Teaching/Lecture/2026/5_VarSelection.pdf Lecture 5]
+- [Teaching/Lecture/2026/6_tree.pdf Lecture 6]
+- [Teaching/Lecture/2026/7_nnet.pdf Lecture 7]
+- [Teaching/Lecture/2026/8_llm.pdf Lecture 8]
 
 
 
@@ -42,6 +45,9 @@
 - [Teaching/Lab/2026/Lab3_Linear_Regression.html Lab 3. Linear Regression] \[[Teaching/Lab/2026/Lab3_Linear_Regression.ipynb download notebook]\]
 - [Teaching/Lab/2026/Lab4_Logistic_Regression.html Lab 4. Logistic Regression] \[[Teaching/Lab/2026/Lab4_Logistic_Regression.ipynb download notebook]\]
 - [Teaching/Lab/2026/Lab5_Model_Selection.html Lab 5. Model Complexity and Variable Selection] \[[Teaching/Lab/2026/Lab5_Model_Selection.ipynb download notebook]\] \[[Teaching/Lab/2026/housing_prices.csv download data]\]
+- [Teaching/Lab/2026/Lab6_Tree_Based_Models.html Lab 6. CART and Advanced Tree-Based Models] \[[Teaching/Lab/2026/Lab6_Tree_Based_Models.ipynb download notebook]\] \[[Teaching/Lab/2026/bank_marketing_tree.csv download data]\]
+- [Teaching/Lab/2026/Lab7_Neural_Networks_CNN.html Lab 7. Neural Networks and Convolutional Neural Networks] \[[Teaching/Lab/2026/Lab7_Neural_Networks_CNN.ipynb download notebook]\] \[[Teaching/Lab/2026/bank_marketing_nn.csv download data]\]
+- [Teaching/Lab/2026/Lab8_Using_an_LLM.html Lab 8. Using an LLM] \[[Teaching/Lab/2026/Lab8_Using_an_LLM.ipynb download notebook]\] \[[Teaching/Lab/2026/customer_support_cases.csv download data]\]
 
 
 == HW and Exercise

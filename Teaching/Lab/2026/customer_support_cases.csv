@@ -1,0 +1,25 @@
+case_id,message,true_category,true_urgency
+1,I received a login alert from a city I have never visited and now my password does not work.,account,high
+2,The tracking page has shown label created for four days. Is the package actually on the way?,delivery,medium
+3,My card was charged twice for the same monthly plan.,billing,medium
+4,The jacket is unused but the color is different from the photo. Can I return it?,returns,low
+5,The app closes every time I open the checkout screen and I need to place an order today.,technical,high
+6,Can you explain the small tax amount on my last invoice?,billing,low
+7,"My order says delivered, but nothing is at my door or building desk.",delivery,high
+8,I changed phones and cannot receive the verification code for my account.,account,medium
+9,The shoes are one size too small. What is the exchange process?,returns,medium
+10,Dark mode is not saving after I close the app.,technical,low
+11,"I canceled yesterday, but the annual subscription charge posted this morning.",billing,high
+12,The reset link says expired even when I use it right after the email arrives.,account,medium
+13,"A birthday gift is due tomorrow, but tracking now shows a three-day delay.",delivery,high
+14,I opened the box but did not use the item. Am I still eligible for a return?,returns,low
+15,Uploaded photos appear rotated and blurry in the product listing.,technical,medium
+16,Why did the promotional credit not appear on my invoice?,billing,medium
+17,Please update the apartment number before the package ships.,delivery,medium
+18,I want to close my account and download a copy of my information.,account,medium
+19,The return label was never emailed to me.,returns,medium
+20,"The website displays an error after I enter payment, but I do not know whether the order was placed.",technical,high
+21,My refund appears smaller than the amount I originally paid.,billing,medium
+22,The package arrived with the shipping box badly damaged.,delivery,medium
+23,Someone changed the email address on my profile without permission.,account,high
+24,I mailed the return ten days ago and have not seen a status update.,returns,medium
