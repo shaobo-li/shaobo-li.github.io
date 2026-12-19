@@ -3,22 +3,6 @@ const cards=[...document.querySelectorAll('.gallery article')];
 const filters=[...document.querySelectorAll('.filters button')];
 const views=[...document.querySelectorAll('.views button')];
 const dialogs=[...document.querySelectorAll('dialog')];
-function urlFor(key) {
-  try {
-    const url = new URL(window.appLinks?.[key]);
-    if(url.protocol === 'https:' && !url.username && !url.password) return url.href;
-  } catch {}
-  return '';
-}
-function appAnchor(url, name) {
-  const a = document.createElement('a');
-  a.href = url;
-  a.target = '_blank';
-  a.rel = 'noopener noreferrer';
-  a.setAttribute('aria-label','Open '+name+' app in a new tab');
-  return a;
-}
-
 function press(set, chosen) {
   set.forEach(b=>b.setAttribute('aria-pressed',String(b === chosen)));
 }
@@ -32,24 +16,6 @@ views.forEach((btn,i)=>btn.addEventListener('click',()=>{
   press(views,btn);
   document.querySelector('.gallery').classList.toggle('list',i===1);
 }));
-
-for (const card of cards) {
-  const id=card.dataset.key;
-  const title=card.querySelector('h2').textContent;
-  const url=urlFor(id);
-  if (!url) continue;
-  const panel=document.getElementById(id);
-  const action=appAnchor(url,title);
-  action.className='try-app';
-  action.textContent='Try it';
-  action.setAttribute('aria-label','Try it — '+title+' (opens in a new tab)');
-  panel.querySelector('.story').append(action);
-  panel.querySelectorAll('.product img').forEach(img=>{
-    const link=appAnchor(url,title);
-    img.replaceWith(link);
-    link.append(img);
-  });
-}
 
 function openWindow(panel){
   if(!panel || panel.open)return;
