@@ -191,3 +191,44 @@ header .about{font-size:.8rem;gap:4px}.about svg{display:none}
 .try-app{margin:9px auto 14px}
 }
 @media(max-width:360px){header .bar{gap:9px 6px}.campus img{width:56px}.campus span{font-size:.7rem}.campus strong{font-size:.77rem}header .about{font-size:.75rem}}
+
+button.try-app {
+  border: 0;
+  cursor: pointer;
+}
+.access-dialog {
+  width: min(440px, 92vw);
+  max-width: 92vw;
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  background: #fff;
+  color: var(--navy);
+}
+.access-dialog::backdrop { background: rgb(7 22 43 / 65%); }
+.access-dialog form { padding: clamp(18px, 5vw, 28px); }
+.access-dialog h2 { margin: 0 0 10px; font-size: 1.5rem; }
+.access-dialog p { margin: 0 0 16px; line-height: 1.5; }
+.access-dialog label { display: block; margin-bottom: 6px; font-weight: 650; }
+.access-dialog input {
+  width: 100%;
+  border: 1px solid #5b6d84;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font: inherit;
+}
+.access-dialog input[aria-invalid="true"] { border-color: #9f182b; }
+.access-dialog .access-feedback { margin: 8px 0 0; color: #9f182b; }
+.access-feedback:empty { display: none; }
+.access-actions { display: flex; flex-wrap: wrap; justify-content: end; gap: 10px; margin-top: 20px; }
+.access-actions button {
+  border: 1px solid var(--blue);
+  border-radius: 999px;
+  min-height: 44px;
+  padding: 8px 16px;
+  color: var(--blue);
+  background: #fff;
+  cursor: pointer;
+}
+.access-actions button[type="submit"] { background: var(--blue); color: #fff; }
+.access-actions button:disabled { opacity: .65; cursor: wait; }

@@ -2,7 +2,7 @@
 const cards=[...document.querySelectorAll('.gallery article')];
 const filters=[...document.querySelectorAll('.filters button')];
 const views=[...document.querySelectorAll('.views button')];
-const dialogs=[...document.querySelectorAll('dialog')];
+const dialogs=[...document.querySelectorAll('dialog:not(#app-access)')];
 function press(set, chosen) {
   set.forEach(b=>b.setAttribute('aria-pressed',String(b === chosen)));
 }
